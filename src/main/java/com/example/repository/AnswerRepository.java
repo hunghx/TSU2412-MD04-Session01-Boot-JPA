@@ -1,4 +1,7 @@
 package com.example.repository;
 
-public class AnswerRepository {
+import com.example.entity.Answer;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface AnswerRepository extends JpaRepository<Answer, Long> {
 }
